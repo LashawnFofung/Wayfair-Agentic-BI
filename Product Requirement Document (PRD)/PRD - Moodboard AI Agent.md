@@ -5,7 +5,7 @@
 | **Pipeline step** | 1 of 5 · **Moodboard** → Trend Discovery → Competitor Monitoring → Insights & Content → Dashboard |
 | **Owner** | Lashawn Fofung (Technical Product Manager and builder) |
 | **Status** | MVP built · v1 requirements below |
-| **Build** | [Lab 01 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2001%3A%20Moodboard%20Generator%20AI%20Agent.md) · [Workflow (JSON)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Moodboard%20Agent%20N8N%20Workflow.json) · [Sample output: Scandinavian jute rug](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/Moodboard%20Agent%20Output%20Round%20Jute%20Rug%20Scandinavian.png) · [Demo](https://youtu.be/d6nro9oYpK4) |
+| **Build** | [Lab 01 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2001%3A%20Moodboard%20Generator%20AI%20Agent.md) · [Workflow (JSON)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/moodboard-agent-n8n-workflow.json) · [Sample output: Scandinavian jute rug](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%201/Moodboard%20Agent%20Output%20Round%20Jute%20Rug%20Scandinavian.png) · [Demo](https://youtu.be/d6nro9oYpK4) |
 
 > *Externship project using Wayfair as the business case. Not affiliated with or endorsed by Wayfair.*
 

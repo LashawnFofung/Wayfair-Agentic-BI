@@ -5,7 +5,7 @@
 | **Pipeline step** | 2 of 5 · Moodboard → **Trend Discovery** → Competitor Monitoring → Insights & Content → Dashboard |
 | **Owner** | Lashawn Fofung (Technical Product Manager and builder) |
 | **Status** | MVP built · v1 requirements below |
-| **Build** | [Lab 02 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2002%20Discovery%20AI%20Agent.md) · [Workflow (v2)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/Market%20Trend%20Discovery%20v2.json) · [Sample report: Shag Rugs](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%202/Shag%20Rug%20Trend%20Report.pdf) |
+| **Build** | [Lab 02 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2002%20Discovery%20AI%20Agent.md) · [Workflow (v2)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/market-trend-discovery-v2.json) · [Sample report: Shag Rugs](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%202/Shag%20Rug%20Trend%20Report.pdf) |
 
 > *Externship project using Wayfair as the business case. Not affiliated with or endorsed by Wayfair.*
 

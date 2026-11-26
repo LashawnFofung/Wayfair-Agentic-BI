@@ -85,7 +85,7 @@ The final dashboard, generated automatically by the n8n pipeline, organizes each
 
 **Built-in features:** search, PDF export, a report date and product count for every run, and an **analysis scope note** that states how many products the insights are based on.
 
-📄 [View the sample dashboard (HTML)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%205/Area_Rug_Dashboard_2026-05-08.html) · 🧩 [Dashboard Builder workflow (JSON)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/Dashboard%20Builder%20Agent.json)
+📄 [View the sample dashboard (HTML)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%205/area-rug-dashboard-2026-05-08.html) · 🧩 [Dashboard Builder workflow (JSON)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/dashboard-builder-agent.json)
 
 ---
 

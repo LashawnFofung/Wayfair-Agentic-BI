@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="Agentic BI: product requirements, case study and prototype for a five-agent market-intelligence pipeline."></picture></p>
 
-# 🛋️ Wayfair Agentic BI
-### Product requirements, case study, and prototype for a 5-agent market-intelligence pipeline
+<div align="center">
 
 **AI Product Management** · 8-week technical externship · Mar 2026 – May 2026
 
@@ -11,6 +10,29 @@
 [![Build Repo](https://img.shields.io/badge/The_Build-Agentic_Workflow_Hub-2EA44F?style=flat&logo=github&logoColor=white)](https://github.com/LashawnFofung/Agentic-Workflow-Hub)
 
 </div>
+
+## Quick Tour
+
+Green cards are the product work. Coral cards are where success is measured.
+
+<table>
+<tr>
+<td><a href="#the-problem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-the-problem-dark.svg"><img src="assets/readme/card-01-the-problem-light.svg" width="420" alt="The Problem: Research is slow and manual. Problem."></picture></a></td>
+<td><a href="#the-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-the-pipeline-dark.svg"><img src="assets/readme/card-02-the-pipeline-light.svg" width="420" alt="The Pipeline: Five agents, one dashboard. Product."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#users"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-users-dark.svg"><img src="assets/readme/card-03-users-light.svg" width="420" alt="Users: Personas and journey maps. Research."></picture></a></td>
+<td><a href="#product-framing-circles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-circles-framing-dark.svg"><img src="assets/readme/card-04-circles-framing-light.svg" width="420" alt="CIRCLES Framing: The case study, step by step. Product."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#success-metrics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-success-metrics-dark.svg"><img src="assets/readme/card-05-success-metrics-light.svg" width="420" alt="Success Metrics: North Star: time-to-insight. Metric."></picture></a></td>
+<td><a href="#spec-vs-build"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-spec-vs-build-dark.svg"><img src="assets/readme/card-06-spec-vs-build-light.svg" width="420" alt="Spec vs. Build: What shipped against the PRDs. Metric."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#artifacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-07-artifacts-dark.svg"><img src="assets/readme/card-07-artifacts-light.svg" width="420" alt="Artifacts: PRDs, prototype and demo videos. Product."></picture></a></td>
+<td><a href="https://github.com/LashawnFofung/Agentic-Workflow-Hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-08-agentic-workflow-hub-dark.svg"><img src="assets/readme/card-08-agentic-workflow-hub-light.svg" width="420" alt="Agentic Workflow Hub: Every agent, built in n8n. Build."></picture></a></td>
+</tr>
+</table>
 
 > *Externship project using Wayfair as the business case. Not affiliated with or endorsed by Wayfair.*
 
@@ -136,7 +158,7 @@ Because I also built the agents, I can show where the MVP matched the spec and w
 | 📊 Case study | [PDF](PRD%20CASE%20STUDY/Wayfair%20Agentic%20AI%20BI%20PRD%20Case%20Study.pdf) · [Video](https://youtu.be/faxDVoOzObo) |
 | 🖥️ Prototype | [Walkthrough video (Base44)](https://youtu.be/7shTzdWxmfE) · [Prototype notes](Prototype/Market%20Intelligence%20Dashboard.md) |
 | 🎬 Final demo | [Externship project demo (Loom)](https://www.loom.com/share/1b0678d00d154691bb7c01cddcfaeb2a) |
-| 🧩 Workflows | [Trend Discovery v2](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/Market%20Trend%20Discovery%20v2.json) · [Competitor Monitoring v2](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/Competitor%20Monitoring%20AI%20Agent%20v2.json) · [Dashboard Builder](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/Dashboard%20Builder%20Agent.json) |
+| 🧩 Workflows | [Trend Discovery v2](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/market-trend-discovery-v2.json) · [Competitor Monitoring v2](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/competitor-monitoring-ai-agent-v2.json) · [Dashboard Builder](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/dashboard-builder-agent.json) |
 | 🧪 All labs & sample outputs | [Agentic Workflow Hub](https://github.com/LashawnFofung/Agentic-Workflow-Hub) |
 
 ---
@@ -161,3 +183,7 @@ Because I also built the agents, I can show where the MVP matched the spec and w
 *Externship project using Wayfair as the business case. Not affiliated with or endorsed by Wayfair.*
 
 </div>
+
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>

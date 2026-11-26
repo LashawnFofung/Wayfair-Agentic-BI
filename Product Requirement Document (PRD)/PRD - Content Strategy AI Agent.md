@@ -5,7 +5,7 @@
 | **Pipeline step** | 4 of 5 · Moodboard → Trend Discovery → Competitor Monitoring → **Insights & Content** → Dashboard |
 | **Owner** | Lashawn Fofung (Technical Product Manager and builder) |
 | **Status** | MVP built · v1 requirements below |
-| **Build** | [Lab 04 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2004%20AI%20Insight%20and%20Content%20Agent.md) · [Workflow](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Content%20Strategy%20AI%20Agent.json) · [Sample output](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%204/Wayfair_Area_Rug_Content_Strategy.html) |
+| **Build** | [Lab 04 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2004%20AI%20Insight%20and%20Content%20Agent.md) · [Workflow](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/content-strategy-ai-agent.json) · [Sample output](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%204/wayfair-area-rug-content-strategy.html) |
 
 > *Externship project using Wayfair as the business case. Not affiliated with or endorsed by Wayfair.*
 

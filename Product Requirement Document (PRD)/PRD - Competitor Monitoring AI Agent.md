@@ -5,7 +5,7 @@
 | **Pipeline step** | 3 of 5 · Moodboard → Trend Discovery → **Competitor Monitoring** → Insights & Content → Dashboard |
 | **Owner** | Lashawn Fofung (Technical Product Manager and builder) |
 | **Status** | MVP built · v1 requirements below |
-| **Build** | [Lab 03 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2003%20Competitor%20Monitoring%20AI%20Agent.md) · [Workflow (v2)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/Competitor%20Monitoring%20AI%20Agent%20v2.json) · [Sample report](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%203/Competitor%20Analysis%20Report%20-%20Area%20Rugs.pdf) |
+| **Build** | [Lab 03 write-up](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Labs/Lab%2003%20Competitor%20Monitoring%20AI%20Agent.md) · [Workflow (v2)](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/N8N%20Workflow/Final%20Deliverables/competitor-monitoring-ai-agent-v2.json) · [Sample report](https://github.com/LashawnFofung/Agentic-Workflow-Hub/blob/main/Lab%20Artifacts/Lab%203/Competitor%20Analysis%20Report%20-%20Area%20Rugs.pdf) |
 
 > *Externship project using Wayfair as the business case. Not affiliated with or endorsed by Wayfair.*
 
